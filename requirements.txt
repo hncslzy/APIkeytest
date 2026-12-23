@@ -1,0 +1,13 @@
+# 本工具**不需要任何第三方依赖**，全部基于 Python 标准库实现。
+# 之所以坚持零依赖：
+#   1. 同一份源码可直接在 Windows / Linux、x86_64 / aarch64 上运行，
+#      不必为每种组合单独解决依赖编译问题；
+#   2. 打包成单文件时体积更小、启动更快、供应链更小。
+#
+# 唯一的外部依赖是 tkinter（图形界面），它随 Python 官方安装包一起提供：
+#   Debian/Ubuntu : sudo apt install python3-tk
+#   RHEL/Fedora   : sudo dnf install python3-tkinter
+#   Arch          : sudo pacman -S tk
+#
+# 仅打包成 .exe / 可执行文件时才需要（运行源码不需要）：
+#   pip install pyinstaller
